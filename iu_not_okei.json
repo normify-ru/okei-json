@@ -1,0 +1,1321 @@
+{
+  "metadata": {
+    "source": "ОКЕИ ОК 015-94 (МК 002-97)",
+    "extraction_date": "2026-02-23",
+    "section": "Приложение А. Международные единицы измерения, не включенные в ОКЕИ",
+    "total_units": 58,
+    "version": "1.0"
+  },
+  "units": [
+    {
+      "code": "017",
+      "designation": {
+        "full": {
+          "ru": "Гектометр"
+        },
+        "short": {
+          "ru": "гм",
+          "en": "hm"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "HMT"
+      },
+      "unit_group": "Единицы длины",
+      "variants": [
+        "гм",
+        "hm",
+        "гектометр",
+        "гектометра",
+        "гектометры",
+        "гектометров"
+      ],
+      "notes": "10² м"
+    },
+    {
+      "code": "045",
+      "designation": {
+        "full": {
+          "ru": "Миля (уставная)"
+        },
+        "short": {
+          "ru": "миля",
+          "en": "mile"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "SMI"
+      },
+      "unit_group": "Единицы длины",
+      "variants": [
+        "миля",
+        "mile",
+        "мили",
+        "миль",
+        "уставная миля",
+        "статутная миля"
+      ],
+      "notes": "1609,344 м"
+    },
+    {
+      "code": "077",
+      "designation": {
+        "full": {
+          "ru": "Акр"
+        },
+        "short": {
+          "ru": "акр",
+          "en": "acre"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "ACR"
+      },
+      "unit_group": "Единицы площади",
+      "variants": [
+        "акр",
+        "acre",
+        "акра",
+        "акры",
+        "акров"
+      ],
+      "notes": "4840 квадратных ярдов ≈ 4046,86 м²"
+    },
+    {
+      "code": "079",
+      "designation": {
+        "full": {
+          "ru": "Квадратная миля"
+        },
+        "short": {
+          "ru": "миля²",
+          "en": "mile²"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "MIK"
+      },
+      "unit_group": "Единицы площади",
+      "variants": [
+        "миля²",
+        "mile²",
+        "квадратная миля",
+        "квадратной мили",
+        "квадратные мили",
+        "квадратных миль"
+      ],
+      "notes": "≈ 2,59 км²"
+    },
+    {
+      "code": "135",
+      "designation": {
+        "full": {
+          "ru": "Жидкостная унция СК"
+        },
+        "short": {
+          "ru": "жидк. унция СК",
+          "en": "fl oz(UK)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "OZI"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "жидк. унция ск",
+        "fl oz(uk)",
+        "жидкостная унция",
+        "жидкостной унции",
+        "жидкостные унции",
+        "жидкостных унций"
+      ],
+      "notes": "28,413 см³"
+    },
+    {
+      "code": "136",
+      "designation": {
+        "full": {
+          "ru": "Джилл СК"
+        },
+        "short": {
+          "ru": "джилл СК",
+          "en": "gill(UK)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "GII"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "джилл ск",
+        "gill(uk)",
+        "джилл",
+        "джилла",
+        "джиллы",
+        "джиллов"
+      ],
+      "notes": "0,142065 дм³"
+    },
+    {
+      "code": "137",
+      "designation": {
+        "full": {
+          "ru": "Пинта СК"
+        },
+        "short": {
+          "ru": "пинта СК",
+          "en": "pt(UK)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "PTI"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "пинта ск",
+        "pt(uk)",
+        "пинта",
+        "пинты",
+        "пинт"
+      ],
+      "notes": "0,568262 дм³"
+    },
+    {
+      "code": "138",
+      "designation": {
+        "full": {
+          "ru": "Кварта СК"
+        },
+        "short": {
+          "ru": "кварта СК",
+          "en": "qt(UK)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "QTI"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "кварта ск",
+        "qt(uk)",
+        "кварта",
+        "кварты",
+        "кварт"
+      ],
+      "notes": "1,136523 дм³"
+    },
+    {
+      "code": "139",
+      "designation": {
+        "full": {
+          "ru": "Галлон СК"
+        },
+        "short": {
+          "ru": "галлон СК",
+          "en": "gal(UK)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "GLI"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "галлон ск",
+        "gal(uk)",
+        "галлон",
+        "галлона",
+        "галлоны",
+        "галлонов"
+      ],
+      "notes": "4,546092 дм³"
+    },
+    {
+      "code": "140",
+      "designation": {
+        "full": {
+          "ru": "Бушель СК"
+        },
+        "short": {
+          "ru": "бушель СК",
+          "en": "bu(UK)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "BUI"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "бушель ск",
+        "bu(uk)",
+        "бушель",
+        "бушеля",
+        "бушели",
+        "бушелей"
+      ],
+      "notes": "36,36874 дм³"
+    },
+    {
+      "code": "141",
+      "designation": {
+        "full": {
+          "ru": "Жидкостная унция США"
+        },
+        "short": {
+          "ru": "жидк. унция США",
+          "en": "fl oz(US)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "OZA"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "жидк. унция сша",
+        "fl oz(us)",
+        "жидкостная унция сша",
+        "жидкостной унции сша"
+      ],
+      "notes": "29,5735 см³"
+    },
+    {
+      "code": "142",
+      "designation": {
+        "full": {
+          "ru": "Джилл США"
+        },
+        "short": {
+          "ru": "джилл США",
+          "en": "gill(US)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "GIA"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "джилл сша",
+        "gill(us)",
+        "джилл сша",
+        "джилла сша"
+      ],
+      "notes": "11,8294 см³"
+    },
+    {
+      "code": "143",
+      "designation": {
+        "full": {
+          "ru": "Жидкостная пинта США"
+        },
+        "short": {
+          "ru": "жидк. пинта США",
+          "en": "liq pt(US)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "PTL"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "жидк. пинта сша",
+        "liq pt(us)",
+        "жидкостная пинта сша",
+        "жидкостной пинты сша"
+      ],
+      "notes": "0,473176 дм³"
+    },
+    {
+      "code": "144",
+      "designation": {
+        "full": {
+          "ru": "Жидкостная кварта США"
+        },
+        "short": {
+          "ru": "жидк. кварта США",
+          "en": "liq qt(US)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "QTL"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "жидк. кварта сша",
+        "liq qt(us)",
+        "жидкостная кварта сша",
+        "жидкостной кварты сша"
+      ],
+      "notes": "0,946353 дм³"
+    },
+    {
+      "code": "145",
+      "designation": {
+        "full": {
+          "ru": "Жидкостный галлон США"
+        },
+        "short": {
+          "ru": "галлон США",
+          "en": "gal(US)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "GLL"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "галлон сша",
+        "gal(us)",
+        "жидкостный галлон сша",
+        "жидкостного галлона сша"
+      ],
+      "notes": "3,78541 дм³"
+    },
+    {
+      "code": "146",
+      "designation": {
+        "full": {
+          "ru": "Баррель (нефтяной) США"
+        },
+        "short": {
+          "ru": "баррель США",
+          "en": "barrel(US)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "BLL"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "баррель сша",
+        "barrel(us)",
+        "нефтяной баррель",
+        "нефтяного барреля",
+        "нефтяные баррели",
+        "нефтяных баррелей"
+      ],
+      "notes": "158,987 дм³"
+    },
+    {
+      "code": "147",
+      "designation": {
+        "full": {
+          "ru": "Сухая пинта США"
+        },
+        "short": {
+          "ru": "сух. пинта США",
+          "en": "dry pt(US)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "PTD"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "сух. пинта сша",
+        "dry pt(us)",
+        "сухая пинта сша",
+        "сухой пинты сша"
+      ],
+      "notes": "0,55061 дм³"
+    },
+    {
+      "code": "148",
+      "designation": {
+        "full": {
+          "ru": "Сухая кварта США"
+        },
+        "short": {
+          "ru": "сух. кварта США",
+          "en": "dry qt(US)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "QTD"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "сух. кварта сша",
+        "dry qt(us)",
+        "сухая кварта сша",
+        "сухой кварты сша"
+      ],
+      "notes": "1,101221 дм³"
+    },
+    {
+      "code": "149",
+      "designation": {
+        "full": {
+          "ru": "Сухой галлон США"
+        },
+        "short": {
+          "ru": "сух. галлон США",
+          "en": "dry gal(US)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "GLD"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "сух. галлон сша",
+        "dry gal(us)",
+        "сухой галлон сша",
+        "сухого галлона сша"
+      ],
+      "notes": "4,404884 дм³"
+    },
+    {
+      "code": "150",
+      "designation": {
+        "full": {
+          "ru": "Бушель США"
+        },
+        "short": {
+          "ru": "бушель США",
+          "en": "bu(US)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "BUA"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "бушель сша",
+        "bu(us)",
+        "бушель сша",
+        "бушеля сша"
+      ],
+      "notes": "35,2391 дм³"
+    },
+    {
+      "code": "151",
+      "designation": {
+        "full": {
+          "ru": "Сухой баррель США"
+        },
+        "short": {
+          "ru": "сух. баррель США",
+          "en": "bbl(US)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "BLD"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "сух. баррель сша",
+        "bbl(us)",
+        "сухой баррель сша",
+        "сухого барреля сша"
+      ],
+      "notes": "115,627 дм³"
+    },
+    {
+      "code": "152",
+      "designation": {
+        "full": {
+          "ru": "Стандарт"
+        },
+        "short": {
+          "ru": "стандарт",
+          "en": ""
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "WSD"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "стандарт",
+        "стандарта",
+        "стандарты",
+        "стандартов"
+      ]
+    },
+    {
+      "code": "153",
+      "designation": {
+        "full": {
+          "ru": "Корд"
+        },
+        "short": {
+          "ru": "корд",
+          "en": ""
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "WCD"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "корд",
+        "корда",
+        "корды",
+        "кордов"
+      ],
+      "notes": "3,63 м³"
+    },
+    {
+      "code": "154",
+      "designation": {
+        "full": {
+          "ru": "Тысячи бордфутов"
+        },
+        "short": {
+          "ru": "тыс. бордфутов",
+          "en": ""
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "MBF"
+      },
+      "unit_group": "Единицы объема",
+      "variants": [
+        "тыс. бордфутов",
+        "тысяча бордфутов",
+        "тысячи бордфутов",
+        "тысяч бордфутов"
+      ],
+      "notes": "2,36 м³"
+    },
+    {
+      "code": "182",
+      "designation": {
+        "full": {
+          "ru": "Нетто-регистровая тонна"
+        },
+        "short": {
+          "ru": "НРТ",
+          "en": ""
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "NTT"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "нрт",
+        "нетто-регистровая тонна",
+        "нетто-регистровой тонны",
+        "нетто-регистровые тонны",
+        "нетто-регистровых тонн"
+      ]
+    },
+    {
+      "code": "183",
+      "designation": {
+        "full": {
+          "ru": "Обмерная (фрахтовая) тонна"
+        },
+        "short": {
+          "ru": "обм. т",
+          "en": ""
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "SHT"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "обм. т",
+        "обмерная тонна",
+        "фрахтовая тонна",
+        "обмерной тонны",
+        "фрахтовой тонны"
+      ]
+    },
+    {
+      "code": "184",
+      "designation": {
+        "full": {
+          "ru": "Водоизмещение"
+        },
+        "short": {
+          "ru": "водоизм.",
+          "en": ""
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "DPT"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "водоизм.",
+        "водоизмещение",
+        "водоизмещения",
+        "водоизмещений"
+      ]
+    },
+    {
+      "code": "186",
+      "designation": {
+        "full": {
+          "ru": "Фунт СК, США"
+        },
+        "short": {
+          "ru": "фунт",
+          "en": "lb"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "LBR"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "фунт",
+        "lb",
+        "фунта",
+        "фунты",
+        "фунтов",
+        "pound",
+        "pounds"
+      ],
+      "notes": "0,45359237 кг"
+    },
+    {
+      "code": "187",
+      "designation": {
+        "full": {
+          "ru": "Унция СК, США"
+        },
+        "short": {
+          "ru": "унция",
+          "en": "oz"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "ONZ"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "унция",
+        "oz",
+        "унции",
+        "унций",
+        "ounce",
+        "ounces"
+      ],
+      "notes": "28,349523 г"
+    },
+    {
+      "code": "188",
+      "designation": {
+        "full": {
+          "ru": "Драхма СК"
+        },
+        "short": {
+          "ru": "драхма СК",
+          "en": "dr"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "DRI"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "драхма ск",
+        "dr",
+        "драхма",
+        "драхмы",
+        "драхм"
+      ],
+      "notes": "1,771745 г"
+    },
+    {
+      "code": "189",
+      "designation": {
+        "full": {
+          "ru": "Гран СК, США"
+        },
+        "short": {
+          "ru": "гран",
+          "en": "gn"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "GRN"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "гран",
+        "gn",
+        "грана",
+        "граны",
+        "гранов",
+        "grain",
+        "grains"
+      ],
+      "notes": "64,798910 мг"
+    },
+    {
+      "code": "190",
+      "designation": {
+        "full": {
+          "ru": "Стоун СК"
+        },
+        "short": {
+          "ru": "стоун",
+          "en": "st"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "STI"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "стоун",
+        "st",
+        "стоуна",
+        "стоуны",
+        "стоунов",
+        "stone",
+        "stones"
+      ],
+      "notes": "6,350293 кг"
+    },
+    {
+      "code": "191",
+      "designation": {
+        "full": {
+          "ru": "Квартер СК"
+        },
+        "short": {
+          "ru": "квартер",
+          "en": "qtr"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "QTR"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "квартер",
+        "qtr",
+        "квартера",
+        "квартеры",
+        "квартеров"
+      ],
+      "notes": "12,700586 кг"
+    },
+    {
+      "code": "192",
+      "designation": {
+        "full": {
+          "ru": "Центал СК"
+        },
+        "short": {
+          "ru": "центал СК",
+          "en": ""
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "CNT"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "центал ск",
+        "центал",
+        "центала",
+        "центалы",
+        "центалов"
+      ],
+      "notes": "45,359237 кг"
+    },
+    {
+      "code": "193",
+      "designation": {
+        "full": {
+          "ru": "Центнер США"
+        },
+        "short": {
+          "ru": "центнер США",
+          "en": "cwt"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "CWA"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "центнер сша",
+        "cwt",
+        "центнер сша",
+        "центнера сша"
+      ],
+      "notes": "45,3592 кг"
+    },
+    {
+      "code": "194",
+      "designation": {
+        "full": {
+          "ru": "Длинный центнер СК"
+        },
+        "short": {
+          "ru": "дл. центнер СК",
+          "en": "cwt(UK)"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "CWI"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "дл. центнер ск",
+        "cwt(uk)",
+        "длинный центнер",
+        "длинного центнера",
+        "длинные центнеры",
+        "длинных центнеров"
+      ],
+      "notes": "50,802345 кг"
+    },
+    {
+      "code": "195",
+      "designation": {
+        "full": {
+          "ru": "Короткая тонна СК, США"
+        },
+        "short": {
+          "ru": "кор. т",
+          "en": "sht"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "STN"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "кор. т",
+        "sht",
+        "короткая тонна",
+        "короткой тонны",
+        "короткие тонны",
+        "коротких тонн"
+      ],
+      "notes": "0,90718474 т"
+    },
+    {
+      "code": "196",
+      "designation": {
+        "full": {
+          "ru": "Длинная тонна СК, США"
+        },
+        "short": {
+          "ru": "дл. т",
+          "en": "lt"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "LTN"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "дл. т",
+        "lt",
+        "длинная тонна",
+        "длинной тонны",
+        "длинные тонны",
+        "длинных тонн"
+      ],
+      "notes": "1,0160469 т"
+    },
+    {
+      "code": "197",
+      "designation": {
+        "full": {
+          "ru": "Скрупул СК, США"
+        },
+        "short": {
+          "ru": "скрупул",
+          "en": "scr"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "SCR"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "скрупул",
+        "scr",
+        "скрупула",
+        "скрупулы",
+        "скрупулов"
+      ],
+      "notes": "1,295982 г"
+    },
+    {
+      "code": "198",
+      "designation": {
+        "full": {
+          "ru": "Пеннивейт СК, США"
+        },
+        "short": {
+          "ru": "пеннивейт",
+          "en": "dwt"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "DWT"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "пеннивейт",
+        "dwt",
+        "пеннивейта",
+        "пеннивейты",
+        "пеннивейтов",
+        "pennyweight"
+      ],
+      "notes": "1,555174 г"
+    },
+    {
+      "code": "199",
+      "designation": {
+        "full": {
+          "ru": "Драхма СК"
+        },
+        "short": {
+          "ru": "драхма СК",
+          "en": "drm"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "DRM"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "драхма ск",
+        "drm",
+        "драхма",
+        "драхмы",
+        "драхм"
+      ],
+      "notes": "3,887935 г"
+    },
+    {
+      "code": "200",
+      "designation": {
+        "full": {
+          "ru": "Драхма США"
+        },
+        "short": {
+          "ru": "драхма США",
+          "en": ""
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "DRA"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "драхма сша",
+        "драхма сша",
+        "драхмы сша"
+      ],
+      "notes": "3,887935 г"
+    },
+    {
+      "code": "201",
+      "designation": {
+        "full": {
+          "ru": "Унция СК, США; тройская унция"
+        },
+        "short": {
+          "ru": "тройск. унция",
+          "en": "apoz"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "APZ"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "тройск. унция",
+        "apoz",
+        "тройская унция",
+        "тройской унции",
+        "тройские унции",
+        "тройских унций",
+        "troy ounce"
+      ],
+      "notes": "31,10348 г"
+    },
+    {
+      "code": "202",
+      "designation": {
+        "full": {
+          "ru": "Тройский фунт США"
+        },
+        "short": {
+          "ru": "тройск. фунт",
+          "en": ""
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "LBT"
+      },
+      "unit_group": "Единицы массы",
+      "variants": [
+        "тройск. фунт",
+        "тройский фунт",
+        "тройского фунта",
+        "тройские фунты",
+        "тройских фунтов"
+      ],
+      "notes": "373,242 г"
+    },
+    {
+      "code": "213",
+      "designation": {
+        "full": {
+          "ru": "Эффективная мощность"
+        },
+        "short": {
+          "ru": "л.с. эфф.",
+          "en": "B.h.p."
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "BHP"
+      },
+      "unit_group": "Технические единицы",
+      "variants": [
+        "л.с. эфф.",
+        "b.h.p.",
+        "эффективная мощность",
+        "эффективной мощности",
+        "эффективные мощности",
+        "эффективных мощностей",
+        "brake horsepower"
+      ],
+      "notes": "245,7 ватт"
+    },
+    {
+      "code": "275",
+      "designation": {
+        "full": {
+          "ru": "Британская тепловая единица"
+        },
+        "short": {
+          "ru": "BTU",
+          "en": "Btu"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "BTU"
+      },
+      "unit_group": "Технические единицы",
+      "variants": [
+        "btu",
+        "Btu",
+        "британская тепловая единица",
+        "британской тепловой единицы",
+        "британские тепловые единицы",
+        "британских тепловых единиц",
+        "british thermal unit"
+      ],
+      "notes": "1,055 кДж"
+    },
+    {
+      "code": "638",
+      "designation": {
+        "full": {
+          "ru": "Гросс"
+        },
+        "short": {
+          "ru": "гросс",
+          "en": "gr"
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "GRO"
+      },
+      "unit_group": "Экономические единицы",
+      "variants": [
+        "гросс",
+        "gr",
+        "144",
+        "гросса",
+        "гроссы",
+        "гроссов",
+        "gross"
+      ],
+      "notes": "144 шт."
+    },
+    {
+      "code": "731",
+      "designation": {
+        "full": {
+          "ru": "Большой гросс"
+        },
+        "short": {
+          "ru": "б. гросс",
+          "en": ""
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "GGR"
+      },
+      "unit_group": "Экономические единицы",
+      "variants": [
+        "б. гросс",
+        "1728",
+        "большой гросс",
+        "большого гросса",
+        "большие гроссы",
+        "больших гроссов",
+        "great gross"
+      ],
+      "notes": "12 гроссов = 1728 шт."
+    },
+    {
+      "code": "738",
+      "designation": {
+        "full": {
+          "ru": "Короткий стандарт"
+        },
+        "short": {
+          "ru": "кор. стандарт",
+          "en": ""
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "SST"
+      },
+      "unit_group": "Экономические единицы",
+      "variants": [
+        "кор. стандарт",
+        "короткий стандарт",
+        "короткого стандарта",
+        "короткие стандарты",
+        "коротких стандартов"
+      ],
+      "notes": "7200 единиц"
+    },
+    {
+      "code": "835",
+      "designation": {
+        "full": {
+          "ru": "Галлон спирта установленной крепости"
+        },
+        "short": {
+          "ru": "галл. спирта",
+          "en": ""
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "PGL"
+      },
+      "unit_group": "Экономические единицы",
+      "variants": [
+        "галл. спирта",
+        "галлон спирта",
+        "галлона спирта",
+        "галлоны спирта",
+        "галлонов спирта",
+        "proof gallon"
+      ]
+    },
+    {
+      "code": "851",
+      "designation": {
+        "full": {
+          "ru": "Международная единица"
+        },
+        "short": {
+          "ru": "МЕ",
+          "en": ""
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "NIU"
+      },
+      "unit_group": "Экономические единицы",
+      "variants": [
+        "ме",
+        "международная единица",
+        "международной единицы",
+        "международные единицы",
+        "международных единиц",
+        "international unit"
+      ],
+      "notes": "Единица биологической активности"
+    },
+    {
+      "code": "853",
+      "designation": {
+        "full": {
+          "ru": "Сто международных единиц"
+        },
+        "short": {
+          "ru": "100 МЕ",
+          "en": ""
+        }
+      },
+      "alphabetic_code": {
+        "national": "",
+        "international": "HIU"
+      },
+      "unit_group": "Экономические единицы",
+      "variants": [
+        "100 ме",
+        "100 международных единиц",
+        "ста международных единиц",
+        "стам международным единицам",
+        "стами международными единицами",
+        "стах международных единицах"
+      ],
+      "notes": "100 МЕ"
+    }
+  ]
+}
